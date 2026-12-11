@@ -67,5 +67,721 @@
   },
   "optionalDependencies": {
     "@rollup/rollup-linux-x64-gnu": "*"
+  },
+  "overrides": {
+    "@github/local-action": {
+      "undici": "^7.30.2",
+      "@actions/artifact": {
+        "archiver": {
+          "archiver-utils": {
+            "glob": {
+              "minimatch": {
+                "brace-expansion": "^2.1.7"
+              }
+            }
+          },
+          "zip-stream": {
+            "archiver-utils": {
+              "glob": {
+                "minimatch": {
+                  "brace-expansion": "^2.1.7"
+                }
+              }
+            }
+          }
+        }
+      },
+      "archiver": {
+        "archiver-utils": {
+          "glob": {
+            "minimatch": {
+              "brace-expansion": "^2.1.7"
+            }
+          }
+        },
+        "zip-stream": {
+          "archiver-utils": {
+            "glob": {
+              "minimatch": {
+                "brace-expansion": "^2.1.7"
+              }
+            }
+          }
+        }
+      }
+    },
+    "@actions/core": {
+      "@actions/http-client": {
+        "undici": "^6.29.1"
+      }
+    },
+    "@jest/globals": {
+      "@jest/expect": {
+        "jest-snapshot": {
+          "@jest/transform": {
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "jest": {
+      "@jest/core": {
+        "@jest/reporters": {
+          "@jest/transform": {
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "@jest/transform": {
+          "babel-plugin-istanbul": {
+            "test-exclude": {
+              "glob": {
+                "minimatch": {
+                  "brace-expansion": "^2.1.7"
+                }
+              }
+            }
+          }
+        },
+        "jest-config": {
+          "babel-jest": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          },
+          "jest-circus": {
+            "@jest/expect": {
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "jest-runtime": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "jest-snapshot": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "jest-runner": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "jest-runtime": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "jest-resolve-dependencies": {
+          "jest-snapshot": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "jest-runner": {
+          "@jest/transform": {
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          },
+          "jest-runtime": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "jest-snapshot": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "jest-runtime": {
+          "@jest/transform": {
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          },
+          "jest-snapshot": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "jest-snapshot": {
+          "@jest/transform": {
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "jest-cli": {
+        "@jest/core": {
+          "@jest/reporters": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "@jest/transform": {
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          },
+          "jest-config": {
+            "babel-jest": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "jest-circus": {
+              "@jest/expect": {
+                "jest-snapshot": {
+                  "@jest/transform": {
+                    "babel-plugin-istanbul": {
+                      "test-exclude": {
+                        "glob": {
+                          "minimatch": {
+                            "brace-expansion": "^2.1.7"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-runtime": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                },
+                "jest-snapshot": {
+                  "@jest/transform": {
+                    "babel-plugin-istanbul": {
+                      "test-exclude": {
+                        "glob": {
+                          "minimatch": {
+                            "brace-expansion": "^2.1.7"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "jest-runner": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-runtime": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                },
+                "jest-snapshot": {
+                  "@jest/transform": {
+                    "babel-plugin-istanbul": {
+                      "test-exclude": {
+                        "glob": {
+                          "minimatch": {
+                            "brace-expansion": "^2.1.7"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "jest-resolve-dependencies": {
+            "jest-snapshot": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "jest-runner": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "jest-runtime": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "jest-runtime": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "jest-snapshot": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "jest-snapshot": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "jest-config": {
+          "babel-jest": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "babel-plugin-istanbul": {
+              "test-exclude": {
+                "glob": {
+                  "minimatch": {
+                    "brace-expansion": "^2.1.7"
+                  }
+                }
+              }
+            }
+          },
+          "jest-circus": {
+            "@jest/expect": {
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "jest-runtime": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "jest-snapshot": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "jest-runner": {
+            "@jest/transform": {
+              "babel-plugin-istanbul": {
+                "test-exclude": {
+                  "glob": {
+                    "minimatch": {
+                      "brace-expansion": "^2.1.7"
+                    }
+                  }
+                }
+              }
+            },
+            "jest-runtime": {
+              "@jest/transform": {
+                "babel-plugin-istanbul": {
+                  "test-exclude": {
+                    "glob": {
+                      "minimatch": {
+                        "brace-expansion": "^2.1.7"
+                      }
+                    }
+                  }
+                }
+              },
+              "jest-snapshot": {
+                "@jest/transform": {
+                  "babel-plugin-istanbul": {
+                    "test-exclude": {
+                      "glob": {
+                        "minimatch": {
+                          "brace-expansion": "^2.1.7"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "ts-jest": {
+      "@jest/transform": {
+        "babel-plugin-istanbul": {
+          "test-exclude": {
+            "glob": {
+              "minimatch": {
+                "brace-expansion": "^2.1.7"
+              }
+            }
+          }
+        }
+      },
+      "babel-jest": {
+        "@jest/transform": {
+          "babel-plugin-istanbul": {
+            "test-exclude": {
+              "glob": {
+                "minimatch": {
+                  "brace-expansion": "^2.1.7"
+                }
+              }
+            }
+          }
+        },
+        "babel-plugin-istanbul": {
+          "test-exclude": {
+            "glob": {
+              "minimatch": {
+                "brace-expansion": "^2.1.7"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ts-jest-resolver": {
+      "jest-resolve": {
+        "jest-haste-map": {
+          "jest-util": {
+            "picomatch": "^2.3.2"
+          },
+          "jest-worker": {
+            "jest-util": {
+              "picomatch": "^2.3.2"
+            }
+          }
+        },
+        "jest-util": {
+          "picomatch": "^2.3.2"
+        }
+      }
+    }
   }
 }
